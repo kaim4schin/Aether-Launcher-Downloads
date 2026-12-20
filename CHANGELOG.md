@@ -1,5 +1,35 @@
 # Änderungsprotokoll
 
+[Zum Release v0.5.2](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.2)
+
+## v0.5.2 · Dashboard und Spielvorschauen
+
+**Windows x64 · 268 MB · öffentliche Testversion · nicht digital signiert**
+
+[**Aether-Setup.exe herunterladen**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.2/Aether-Setup.exe)
+
+### Dashboard und Spielvorschauen
+
+- Die anklickbare Vorschauleiste zeigt je nach Fensterbreite zwei bis sechs Spiele. Wähle ein Cover für die große Ansicht. Das Spiel startet erst über **Spiel starten**.
+- Die dunkle Oberfläche nutzt tiefes Blau und hellere Karten. Das helle Design hat kühlere Flächen. Akzentfarben aus Covern sind dezenter.
+- Fehlt ein Hintergrundbild und ein Cover, kann Aether das lokale Spielsymbol vor einem weichgezeichneten Hintergrund zeigen.
+
+### Bibliothek und Customizing
+
+- Wähle eine Plattform und kombiniere den Filter mit der Titelsuche. Der Zähler zeigt Treffer und Gesamtzahl.
+- Die Coverbreite passt sich an das Fenster und die geöffnete Detailleiste an.
+- Blättere unter **Customizing** durch deine Spiele. Die Live-Vorschau zeigt Hintergrund, Cover, Plattform und erfasste Spielzeit. **Zur Bibliothek** öffnet die Details des ausgewählten Spiels.
+
+### Installation und Update
+
+Mit v0.5.1 kannst du unter **Einstellungen → Updates → Nach Updates suchen** die neue Version abrufen. Für die manuelle Installation beende Aether im Windows-Infobereich und öffne **Aether-Setup.exe**. Die Installation funktioniert offline und ohne Entwicklermodus. Profil und Bibliothek bleiben erhalten.
+
+**SHA-256 · Aether-Setup.exe**
+
+`94782573F64FE97DBFE76EBCB0488E04F218DCF9F8695D8316BAF40354E5F660`
+
+---
+
 [Zum Release v0.5.1](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.1)
 
 ## v0.5.1 · Updates im Launcher
