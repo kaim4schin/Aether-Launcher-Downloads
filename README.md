@@ -11,25 +11,21 @@
 
 Steam · Epic Games · Ubisoft Connect · EA App · Lokale Spiele
 
-### [↓ Aether für Windows herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.2/Aether-Setup.exe)
+### [↓ Aether für Windows herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe)
 
-**v0.5.2**　·　Windows x64　·　268 MB　·　Öffentliche Testversion
+**v0.5.3**　·　Windows x64　·　268 MB　·　Öffentliche Testversion
 
-[Installation](#installation)　 /　 [Was ist neu?](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.2)　 /　 [Änderungsprotokoll](CHANGELOG.md)　 /　 [Häufige Fragen](#häufige-fragen)
+[Installation](#installation)　 /　 [Was ist neu?](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.3)　 /　 [Änderungsprotokoll](CHANGELOG.md)　 /　 [Häufige Fragen](#häufige-fragen)
 
 </div>
 
 [![Das Aether-Dashboard mit R.E.P.O., Schnellstart, Favoriten und Systemauslastung](images/dashboard.png)](images/dashboard.png)
 
-## Neu in v0.5.2 · Dashboard und Spielvorschauen
+## Neu in v0.5.3 · Spiele per Rechtsklick verwalten
 
-Wähle ein Cover in der neuen **Vorschauleiste** unter dem Titelbild. Die große Ansicht wechselt zum ausgewählten Spiel. Erst ein Klick auf **Spiel starten** öffnet es. Fehlen Cover und Hintergrund, kann Aether das lokale Spielsymbol vor einem weichgezeichneten Hintergrund anzeigen.
+Klicke auf dem Dashboard oder in der Bibliothek mit der rechten Maustaste auf ein Spiel. Du kannst es starten, seinen **Installationsordner öffnen** oder **Spiel deinstallieren** wählen. Vor der Deinstallation siehst du den Spielnamen und den Pfad und kannst abbrechen.
 
-- **Bibliothek** – Kombiniere die Suche mit dem Plattformfilter. Die Kacheln passen sich an, wenn du die Detailleiste öffnest.
-- **Design** – Blättere unter **Customizing** durch deine Spiele und vergleiche die neuen Farben mit unterschiedlichen Covern.
-- **Update von v0.5.1** – Öffne **Einstellungen → Updates → Nach Updates suchen** oder lade den Installer oben herunter.
-
-[Alle Änderungen in v0.5.2](CHANGELOG.md)
+[Alle Änderungen in v0.5.3](CHANGELOG.md)
 
 ## Direkt weiterspielen
 
@@ -63,7 +59,7 @@ Mit der **Cinematic-Ansicht** passen sich die Akzentfarben dem aktuellen Spielbi
 
 > **Öffentliche Testversion** · Das Setup ist noch nicht digital signiert. Windows kann beim Öffnen eine Warnung anzeigen. Die [SHA-256-Prüfsumme](CHANGELOG.md) findest du im Änderungsprotokoll.
 
-1. Lade [**Aether-Setup.exe**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.2/Aether-Setup.exe) herunter. Du brauchst nur diese Datei. Die Installation funktioniert offline und ohne Windows-Entwicklermodus.
+1. Lade [**Aether-Setup.exe**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe) herunter. Du brauchst nur diese Datei. Die Installation funktioniert offline und ohne Windows-Entwicklermodus.
 2. Falls Aether bereits läuft, beende es über das Symbol im Windows-Infobereich.
 3. Öffne das Setup und lies die Testbedingungen. Wähle bei Bedarf die Desktopverknüpfung oder **Intel PresentMon** für die FPS-Anzeige aus.
 4. Klicke auf **Installieren** und anschließend auf **Aether starten**.
@@ -115,6 +111,6 @@ Wenn der Hintergrundbetrieb eingeschaltet ist, beendest du Aether über das Symb
 
 <div align="center">
 
-**[Aether-Setup.exe herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.2/Aether-Setup.exe)**　·　[Alle Versionen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases)　·　[Änderungsprotokoll](CHANGELOG.md)
+**[Aether-Setup.exe herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe)**　·　[Alle Versionen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases)　·　[Änderungsprotokoll](CHANGELOG.md)
 
 </div>

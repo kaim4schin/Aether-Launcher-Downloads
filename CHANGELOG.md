@@ -1,5 +1,23 @@
 # Änderungsprotokoll
 
+## [v0.5.3 · Spiele per Rechtsklick verwalten](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.3)
+
+Auf dem Dashboard und in der Bibliothek öffnet ein Rechtsklick das Menü für das angeklickte Spiel. Das funktioniert auch, wenn gerade ein anderes Spiel ausgewählt ist.
+
+- **Spielen** startet das Spiel direkt.
+- **Installationsordner öffnen** zeigt die Spieldateien im Windows-Explorer.
+- **Spiel deinstallieren** zeigt zuerst den Spielnamen und den Installationspfad. Du kannst abbrechen. Nach deiner Bestätigung übernimmt Steam oder das zugehörige Deinstallationsprogramm. Ist die Zuordnung unklar, öffnet Aether die Liste der installierten Apps in Windows.
+
+Beende laufende Spiele vor der Deinstallation. Aether löscht selbst keine Spielordner.
+
+**Update von v0.5.2** – Profil und Bibliothek bleiben erhalten. Beende Aether vor der Installation auch im Infobereich.
+
+**Windows x64** · Aether-Setup.exe · 268 MB · Unsignierte Testversion
+
+**SHA-256** · 0d6860dc0a29a6c3a7357370cc62c7674c2cabbb11cd4b93d9968856cfa18e25
+
+---
+
 [Zum Release v0.5.2](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.2)
 
 ## v0.5.2 · Dashboard und Spielvorschauen
