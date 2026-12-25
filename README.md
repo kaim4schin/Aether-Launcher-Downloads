@@ -13,7 +13,7 @@ Steam · Epic Games · Ubisoft Connect · EA App · Lokale Spiele
 
 ### [↓ Aether für Windows herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.4/Aether-Setup.exe)
 
-**v0.5.4**　·　Windows x64　·　268,5 MB　·　Öffentliche Vorabversion
+**v0.5.4**　·　Windows x64　·　268,5 MB　·　Öffentliche Version
 
 [Installation](#installation)　 /　 [Was ist neu?](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.4)　 /　 [Änderungsprotokoll](CHANGELOG.md)　 /　 [Häufige Fragen](#häufige-fragen)
 
@@ -36,7 +36,7 @@ Steam · Epic Games · Ubisoft Connect · EA App · Lokale Spiele
 [Alle Änderungen und SHA-256-Prüfsumme](CHANGELOG.md)
 ## Installation
 
-> **Öffentliche Vorabversion** · Das Setup ist noch nicht digital signiert. Windows kann beim Öffnen eine Warnung anzeigen. Die [SHA-256-Prüfsumme](CHANGELOG.md) findest du im Änderungsprotokoll.
+> **Öffentliche Version** · Das Setup ist noch nicht digital signiert. Windows kann beim Öffnen eine Warnung anzeigen. Die [SHA-256-Prüfsumme](CHANGELOG.md) findest du im Änderungsprotokoll.
 
 1. Lade [**Aether-Setup.exe**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.4/Aether-Setup.exe) herunter. Du brauchst nur diese Datei. Die Installation funktioniert offline und ohne Windows-Entwicklermodus.
 2. Falls Aether bereits läuft, beende es über das Symbol im Windows-Infobereich.
@@ -45,7 +45,7 @@ Steam · Epic Games · Ubisoft Connect · EA App · Lokale Spiele
 
 ## Updates im Launcher
 
-**v0.5.4 ist eine Vorabversion.** Lade sie über den Link oben herunter. Die automatische öffentliche Updatesuche überspringt Vorabversionen. Beende Aether vor der Installation auch im Infobereich. Deine Daten der bisherigen Desktop-Version bleiben erhalten.
+**v0.5.4 ist im öffentlichen Updatekanal verfügbar.** Wenn ein privater Testkanal eingerichtet ist, wechsle für die öffentliche Suche zurück. Beende Aether vor der Installation auch im Infobereich. Deine Daten der bisherigen Desktop-Version bleiben erhalten.
 
 Öffne **Einstellungen → Updates** und wähle **Nach Updates suchen**. Wenn du die automatische Prüfung aktivierst, sucht Aether beim Start und alle zwölf Stunden nach neuen Versionen. Für öffentliche Updates brauchst du kein GitHub-Konto.
 

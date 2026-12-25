@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-## [v0.5.4](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.4) · Öffentliche Vorabversion für Windows x64
+## [v0.5.4](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.4) · Öffentliche Version für Windows x64
 
 - Die gemeinsame Navigation verbindet Dashboard, Bibliothek, Sammlungen, Statistiken, Customizing und Einstellungen. Mit F11 wechselst du in den Vollbildmodus.
 - Automatische Sammlungen gruppieren Spiele nach Titel, Favoriten und Spielzeit. Eigene Sammlungen kannst du separat anlegen und durchsuchen.
@@ -10,7 +10,7 @@
 
 ### Installation und Grenzen
 
-Beende Aether auch im Infobereich und installiere **Aether-Setup.exe** über die bisherige Desktop-Version. Die lokalen Daten bleiben erhalten. Die Vorabversion wird nicht über die automatische öffentliche Updatesuche angeboten.
+Beende Aether auch im Infobereich und installiere **Aether-Setup.exe** über die bisherige Desktop-Version. Die lokalen Daten bleiben erhalten. Ab v0.5.3 findest du das Update unter **Einstellungen → Updates → Nach Updates suchen**. Verwende dafür den öffentlichen Kanal ohne Testtoken.
 
 Das Setup ist unsigniert. Intel PresentMon ist optional. Overlay und Spielzeiterkennung hängen vom Spiel und Fenstermodus ab. Die lokale Genrezuordnung nutzt Titelregeln und kann unvollständig sein.
 
