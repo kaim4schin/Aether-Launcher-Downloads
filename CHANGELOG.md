@@ -1,5 +1,22 @@
 # Änderungsprotokoll
 
+## [v0.5.4](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.4) · Öffentliche Vorabversion für Windows x64
+
+- Die gemeinsame Navigation verbindet Dashboard, Bibliothek, Sammlungen, Statistiken, Customizing und Einstellungen. Mit F11 wechselst du in den Vollbildmodus.
+- Automatische Sammlungen gruppieren Spiele nach Titel, Favoriten und Spielzeit. Eigene Sammlungen kannst du separat anlegen und durchsuchen.
+- Die Statistik zeigt Spielzeiten nach Zeitraum, Cover und Plattformlogos. Die erweiterte Bildsuche unterscheidet Cover und breite Hintergrundbilder besser.
+- Schnellstart, Spiel- und Overlay-Erkennung wurden überarbeitet. Lokale Spiele wie DataCenter Tycoon werden besser zugeordnet.
+- Unter **Customizing → Layout** kannst du die neuen Startanimationen für Aether und Spiele ansehen.
+
+### Installation und Grenzen
+
+Beende Aether auch im Infobereich und installiere **Aether-Setup.exe** über die bisherige Desktop-Version. Die lokalen Daten bleiben erhalten. Die Vorabversion wird nicht über die automatische öffentliche Updatesuche angeboten.
+
+Das Setup ist unsigniert. Intel PresentMon ist optional. Overlay und Spielzeiterkennung hängen vom Spiel und Fenstermodus ab. Die lokale Genrezuordnung nutzt Titelregeln und kann unvollständig sein.
+
+**Aether-Setup.exe** · 268.529.152 Bytes  
+SHA-256 `373de3c1f5841485ccd23370fc1899ff590b044d1ccb9a783ba5d7fe8f596667`
+
 ## [v0.5.3 · Spiele per Rechtsklick verwalten](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.3)
 
 Auf dem Dashboard und in der Bibliothek öffnet ein Rechtsklick das Menü für das angeklickte Spiel. Das funktioniert auch, wenn gerade ein anderes Spiel ausgewählt ist.

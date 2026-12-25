@@ -11,67 +11,41 @@
 
 Steam · Epic Games · Ubisoft Connect · EA App · Lokale Spiele
 
-### [↓ Aether für Windows herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe)
+### [↓ Aether für Windows herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.4/Aether-Setup.exe)
 
-**v0.5.3**　·　Windows x64　·　268 MB　·　Öffentliche Testversion
+**v0.5.4**　·　Windows x64　·　268,5 MB　·　Öffentliche Vorabversion
 
-[Installation](#installation)　 /　 [Was ist neu?](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.3)　 /　 [Änderungsprotokoll](CHANGELOG.md)　 /　 [Häufige Fragen](#häufige-fragen)
+[Installation](#installation)　 /　 [Was ist neu?](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/tag/v0.5.4)　 /　 [Änderungsprotokoll](CHANGELOG.md)　 /　 [Häufige Fragen](#häufige-fragen)
 
 </div>
 
-[![Das Aether-Dashboard mit R.E.P.O., Schnellstart, Favoriten und Systemauslastung](images/dashboard.png)](images/dashboard.png)
+[![Dashboard mit DataCenter Tycoon und der Reihe Weiterspielen](images/dashboard-054.jpg)](images/dashboard-054.jpg)
 
-## Neu in v0.5.3 · Spiele per Rechtsklick verwalten
+## Neu in v0.5.4
 
-Klicke auf dem Dashboard oder in der Bibliothek mit der rechten Maustaste auf ein Spiel. Du kannst es starten, seinen **Installationsordner öffnen** oder **Spiel deinstallieren** wählen. Vor der Deinstallation siehst du den Spielnamen und den Pfad und kannst abbrechen.
+Über die obere Navigation erreichst du alle Bereiche. Starte ein Spiel direkt aus **Weiterspielen** oder wechsle mit **F11** in den Vollbildmodus.
 
-[Alle Änderungen in v0.5.3](CHANGELOG.md)
+| Bereich | Was du dort findest |
+| --- | --- |
+| **Bibliothek** | Suche nach Spielen, filtere nach Plattform oder Sammlung und passe Cover über die erweiterte Bildsuche an. |
+| **Sammlungen** | Entdecke automatische Gruppen für Genres, Favoriten und häufig gespielte Titel. Ergänze eigene Sammlungen. |
+| **Statistiken** | Vergleiche Spielzeiten nach Zeitraum und suche in der Rangliste nach einzelnen Spielen. |
+| **Customizing** | Passe Farben, Schrift, Hintergrundbilder und Cover an. Unter Layout kannst du beide Startanimationen ansehen. |
+| **Einstellungen** | Verwalte Profil, Hintergrundbetrieb, Overlay und Updates. |
 
-## Direkt weiterspielen
-
-Du weißt, welches Spiel du starten willst, aber nicht mehr, wo du es installiert hast? Aether durchsucht deinen PC und bringt die gefundenen Spiele in einer gemeinsamen Bibliothek zusammen. Suche nach dem Titel, starte einen Favoriten oder spiele direkt vom Dashboard aus weiter.
-
-Das Dashboard zeigt dein zuletzt gespieltes Spiel mit Logo, Hintergrund und Spielzeit. Über die Pfeile blätterst du durch deine Sammlung. Wenn du dich nicht entscheiden kannst, lässt du dir ein zufälliges Spiel vorschlagen.
-
-## Vom Cover ins Spiel
-
-| Schnellstart | Spieldetails |
-| :--- | :--- |
-| [![Spielebibliothek mit Plattformfilter und neun Spielcovern](images/library.png)](images/library.png) | [![Detailleiste mit Hintergrundbild und Startknopf für Satisfactory](images/details.png)](images/details.png) |
-| Fahre mit der Maus über ein Cover und klicke auf den grünen Startknopf. | Klicke auf die Kachel, um Spielzeit, letzte Sitzungen und persönliche Notizen zu sehen. Schließe die Seitenleiste für mehr Platz. |
-
-Fehlt ein Titel? Über **Spiel hinzufügen** kannst du die ausführbare Datei selbst auswählen. Eigene Cover, Logos und Hintergrundbilder lassen sich auch für manuell installierte Spiele verwenden.
-
-## Dein Dashboard, dein Design
-
-[![Live-Vorschau der Cinematic-Ansicht mit Einstellungen für Bildwechsel, Unschärfe und Abdunklung](images/studio.png)](images/studio.png)
-
-Mit der **Cinematic-Ansicht** passen sich die Akzentfarben dem aktuellen Spielbild an. Unter **Customizing** siehst du die Änderungen direkt in der Vorschau. Lege fest, wie oft das Bild wechselt, wie stark es abgedunkelt wird und wie viel Unschärfe du möchtest. Für eine kompakte Ansicht kannst du das große Spielbild abschalten.
-
-| Funktion | Was du damit machen kannst |
-| :--- | :--- |
-| **Widgets** | Ordne Uhrzeit, Favoriten, zuletzt gespielte Titel und Systemwerte im Raster an und passe die Größe an. |
-| **Schnellstart** | Hefte häufig genutzte Programme direkt ans Dashboard. |
-| **Spielzeit** | Sieh dir deine letzten Sitzungen an. Auf Wunsch erfasst Aether die Spielzeit im Windows-Infobereich weiter. |
-| **Performance** | Behalte CPU, GPU und RAM auf dem Dashboard im Blick. Im Spiel zeigt das optionale Overlay FPS, CPU und GPU an. |
-
+[Alle Änderungen und SHA-256-Prüfsumme](CHANGELOG.md)
 ## Installation
 
-> **Öffentliche Testversion** · Das Setup ist noch nicht digital signiert. Windows kann beim Öffnen eine Warnung anzeigen. Die [SHA-256-Prüfsumme](CHANGELOG.md) findest du im Änderungsprotokoll.
+> **Öffentliche Vorabversion** · Das Setup ist noch nicht digital signiert. Windows kann beim Öffnen eine Warnung anzeigen. Die [SHA-256-Prüfsumme](CHANGELOG.md) findest du im Änderungsprotokoll.
 
-1. Lade [**Aether-Setup.exe**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe) herunter. Du brauchst nur diese Datei. Die Installation funktioniert offline und ohne Windows-Entwicklermodus.
+1. Lade [**Aether-Setup.exe**](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.4/Aether-Setup.exe) herunter. Du brauchst nur diese Datei. Die Installation funktioniert offline und ohne Windows-Entwicklermodus.
 2. Falls Aether bereits läuft, beende es über das Symbol im Windows-Infobereich.
 3. Öffne das Setup und lies die Testbedingungen. Wähle bei Bedarf die Desktopverknüpfung oder **Intel PresentMon** für die FPS-Anzeige aus.
 4. Klicke auf **Installieren** und anschließend auf **Aether starten**.
 
-| Profil einrichten | Spiele entdecken |
-| :--- | :--- |
-| [![Willkommensansicht mit optionalem Anzeigenamen und Profilbild](images/welcome.png)](images/welcome.png) | [![Ergebnis der automatischen Spielsuche, aufgeschlüsselt nach Plattform](images/scan.png)](images/scan.png) |
-| Wähle einen Anzeigenamen, ein Profilbild und dein Design. Du kannst die Einrichtung überspringen und später in den Einstellungen öffnen. | Aether zeigt dir, wie viele Spiele es pro Plattform gefunden hat. Weitere Titel kannst du jederzeit manuell hinzufügen. |
-
 ## Updates im Launcher
 
-[![Update-Einstellungen mit manueller Suche und optionaler automatischer Prüfung](images/updates.png)](images/updates.png)
+**v0.5.4 ist eine Vorabversion.** Lade sie über den Link oben herunter. Die automatische öffentliche Updatesuche überspringt Vorabversionen. Beende Aether vor der Installation auch im Infobereich. Deine Daten der bisherigen Desktop-Version bleiben erhalten.
 
 Öffne **Einstellungen → Updates** und wähle **Nach Updates suchen**. Wenn du die automatische Prüfung aktivierst, sucht Aether beim Start und alle zwölf Stunden nach neuen Versionen. Für öffentliche Updates brauchst du kein GitHub-Konto.
 
@@ -111,6 +85,6 @@ Wenn der Hintergrundbetrieb eingeschaltet ist, beendest du Aether über das Symb
 
 <div align="center">
 
-**[Aether-Setup.exe herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.3/Aether-Setup.exe)**　·　[Alle Versionen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases)　·　[Änderungsprotokoll](CHANGELOG.md)
+**[Aether-Setup.exe herunterladen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases/download/v0.5.4/Aether-Setup.exe)**　·　[Alle Versionen](https://github.com/kaim4schin/Aether-Launcher-Downloads/releases)　·　[Änderungsprotokoll](CHANGELOG.md)
 
 </div>
